@@ -1,0 +1,95 @@
+.watchwrc {
+ height:200px;
+ width:590px;
+ border:3px solid rgb(255, 137, 137);
+ color:rgb(255, 0, 0);
+ background-color:rgb(77, 198, 255);
+ display:inline-block;
+ margin:3px;
+ padding:50px;
+ border-radius: 30px;
+}
+
+.watchwrc:hover {
+  background-color: rgb(68, 134, 197);
+}
+
+.mybutton {
+  width: 160px;
+  height: 80px;
+  background-color: gold;
+  border: 2px solid firebrick;
+  border-radius: 10px;
+  font-size: 21px;
+}
+
+.mybutton:hover {
+  background-color: rgb(255, 166, 0);
+  transform: translateY(-2px);
+}
+
+nav {
+  border: 1px;
+  background-color: rgb(4, 0, 255);
+  color: white;
+  padding: 6px;
+}
+
+nav:hover {
+  background-color: rgb(69, 77, 167);
+}
+
+a {
+  color: rgb(255, 255, 255);
+  font-size: 23px;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.7;
+  color: black;
+  transform: translateY(20px);
+}
+
+body {
+  background-color: rgb(204, 230, 255);
+}
+
+h3 {
+  font-size: 25px;
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  font-size: 25px;
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  font-size: 25px;
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+img {
+    opacity: 1.0;
+}
+
+img:hover {
+  opacity: 0.7;
+}
+
+@media screen and (max-width: 600px) {
+  body {
+  background-color: rgb(198, 182, 254);
+  }
+  h1 {
+    color: brown;
+}
+}
+
+html {
+scroll-behavior: smooth;
+}
